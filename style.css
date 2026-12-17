@@ -226,6 +226,24 @@ body.is-love-mode .music-panel { border-color: rgba(219, 148, 181, .2); backgrou
 body.is-love-mode .music-note { background: linear-gradient(145deg, #9e5e86, #794873); }
 body.is-love-mode .icon-button { border-color: rgba(207, 135, 168, .24); color: #ecc3da; background: #302333; }
 body.is-love-mode .icon-button:hover { background: #3c2b40; }
+.success-photo {
+  width: 100%;
+  max-height: 260px;
+  margin: 18px 0 0;
+  overflow: hidden;
+  border: 1px solid rgba(231, 183, 213, .3);
+  border-radius: 20px;
+  background: #241a29;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .28);
+}
+.success-photo img {
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 44%;
+}
 .result-icon {
   position: relative;
   display: grid;
