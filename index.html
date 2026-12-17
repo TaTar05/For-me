@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d18">
+  <meta name="description" content="เกมถามใจเล็ก ๆ จากตาต้า 💜">
+  <title>Do You Like ตาต้า? 💜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient--one" aria-hidden="true"></div>
+  <div class="ambient ambient--two" aria-hidden="true"></div>
+  <div class="sparkle-field" id="sparkleField" aria-hidden="true"></div>
+  <div class="heart-rain" id="heartRain" aria-hidden="true"></div>
+  <div class="burst-field" id="burstField" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Do You Like ตาต้า? หน้าแรก">
+        <span class="brand-mark" aria-hidden="true">♡</span>
+        <span>little love quiz</span>
+      </a>
+      <span class="header-note"><span aria-hidden="true">✦</span> a tiny question for you</span>
+    </header>
+
+    <section class="screen screen--active" id="homeScreen" aria-labelledby="mainTitle">
+      <div class="question-card">
+        <div class="card-decoration card-decoration--top" aria-hidden="true">✧</div>
+        <div class="portrait" aria-hidden="true">
+          <span class="portrait-heart">♥</span>
+          <span class="portrait-sparkle portrait-sparkle--one">✦</span>
+          <span class="portrait-sparkle portrait-sparkle--two">✧</span>
+        </div>
+        <p class="eyebrow">ขอถามอะไรหน่อยได้มั้ย</p>
+        <h1 id="mainTitle">ชอบต้ามั้ย? <span>💜</span></h1>
+        <p class="intro"><br>ตอบตามความจริง</p>
+
+        <div class="answer-area">
+          <div class="tease-message" id="teaseMessage" aria-live="polite" aria-atomic="true">
+            <span class="message-sparkle" aria-hidden="true">✦</span>
+            <span id="teaseText">เลือกคำตอบดีๆหน่อย</span>
+          </div>
+          <div class="choice-row" id="choiceRow">
+            <button class="choice-button choice-button--yes" id="likeButton" type="button">
+              <span class="button-icon" aria-hidden="true">💜</span>
+              <span id="likeButtonText">ชอบ</span>
+            </button>
+            <button class="choice-button choice-button--no" id="dislikeButton" type="button">
+              <span class="button-icon" aria-hidden="true">💔</span>
+              <span>ไม่ชอบ</span>
+            </button>
+          </div>
+        </div>
+        <p class="tiny-note"><span aria-hidden="true">♡</span> คำตอบนี้ทำให้ตาต้ามีความสุขนะ</p>
+        <div class="card-decoration card-decoration--bottom" aria-hidden="true">✧</div>
+      </div>
+      <p class="footer-note">made with a little bit of love <span aria-hidden="true">♡</span></p>
+    </section>
+
+    <section class="screen result-screen" id="successScreen" aria-labelledby="successTitle" hidden>
+      <div class="result-card result-card--success">
+        <div class="result-icon result-icon--success" aria-hidden="true">
+          <span>💜</span><i>✦</i><b>♡</b>
+        </div>
+        <p class="eyebrow">ใครส่งมาหน๋อ</p>
+        <h1 id="successTitle">รู้อยู่แล้วว่าชอบต้า <span>💜</span></h1>
+        <p class="result-copy">ชอบต้าอ่ะสิ๊ </p>
+        <div class="love-stamp" aria-hidden="true">YOU<br>+ ME <span>♡</span></div>
+        <div class="music-panel" aria-label="ควบคุมเพลงบรรเลง">
+          <span class="music-note" aria-hidden="true">♫</span>
+          <div class="music-details">
+            <strong>cotton candy confession</strong>
+            <span id="musicStatus" aria-live="polite">เพลงบรรเลงต้นฉบับ</span>
+          </div>
+          <div class="music-controls">
+            <button class="icon-button" id="playPauseButton" type="button" aria-label="หยุดเพลง" title="เล่น / หยุดเพลง">
+              <span id="playPauseIcon" aria-hidden="true">Ⅱ</span>
+            </button>
+            <button class="icon-button" id="muteButton" type="button" aria-label="ปิดเสียง" title="เปิด / ปิดเสียง">
+              <span id="muteIcon" aria-hidden="true">♫</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <p class="footer-note">วันนี้ใจตาต้าเป็นสีม่วงแล้วนะ <span aria-hidden="true">♡</span></p>
+    </section>
+
+    <section class="screen result-screen" id="sadScreen" aria-labelledby="sadTitle" hidden>
+      <div class="result-card result-card--sad">
+        <div class="result-icon result-icon--sad" aria-hidden="true">
+          <span>💔</span><i>﹏</i><b>｡</b>
+        </div>
+        <p class="eyebrow">โอ๊ะ... คำตอบนี้เจ็บจี๊ดเลย</p>
+        <h1 id="sadTitle">เสียใจจัง นึกว่าชอบต้า <span></span></h1>
+        <p class="result-copy">ใจร้ายจังเลยนะ 555</p>
+        <div class="sad-hearts" aria-hidden="true">♡　💔　♡</div>
+        <button class="choice-button choice-button--yes restart-button" id="restartButton" type="button">
+          <span class="button-icon" aria-hidden="true">💜</span>
+          <span>กลับไปใหม่</span>
+        </button>
+      </div>
+      <p class="footer-note">ยังมีโอกาสเปลี่ยนใจนะ... <span aria-hidden="true">♡</span></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
