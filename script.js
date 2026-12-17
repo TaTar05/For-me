@@ -19,11 +19,11 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   const teaseMessages = [
-    'แน่ใจนะว่าจะกดเรา 😳',
+    'แน่ใจนะว่าจะกดชอบ ',
     'อุ๊ย! เกือบโดนแล้ว',
-    'จับเราให้ได้ก่อนสิ 555',
+    'จับให้ได้ก่อนสิ 555',
     'อีกนิดเดียวเองงง',
-    'โอเค ๆ ยอมแล้วก็ได้ 🥺'
+    'โอเค ๆ ยอมแล้วก็ได้ '
   ];
 
   let dodgeCount = 0;
